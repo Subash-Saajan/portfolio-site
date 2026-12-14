@@ -15,7 +15,7 @@ Also known as: Subash Saajan. GitHub: Subash-Saajan.
 - [Cortex](https://github.com/Subash-Saajan/cortex_agent): an AI email and calendar assistant on LangGraph and Gemini. Drafts emails and calendar events that the user confirms before anything is sent. Long-term memory on PostgreSQL with pgvector, Gmail and Calendar through Google OAuth. Was deployed on AWS (ECS Fargate, RDS) with Docker, Terraform and GitHub Actions.
 - [Vadavai Matha](https://vadavai-matha.vercel.app): bilingual (English and Tamil) website for the Holy Family Shrine in Vadakkankulam, built with Next.js and TypeScript, with structured data and cited history pages.
 - [ClipSmith](https://github.com/Subash-Saajan/ClipSmith): turns long YouTube videos into short clips using speech-to-text and an LLM, with a NestJS and BullMQ job queue.
-- Other sites: [Fenivi Research](https://feniviresearch.in), [GBS Accelerate](https://gbsaccelerate.com), [Anfed](https://anfed.vercel.app), [Brighty Beauty](https://brightybeauty.com).
+- Other sites: [Fenivi Research](https://www.feniviresearch.com), [GBS Accelerate](https://gbsaccelerate.com), [Anfed](https://anfed.vercel.app), [Brighty Beauty](https://brightybeauty.com).
 
 ## Skills
 
