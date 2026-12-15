@@ -27,7 +27,7 @@ Also known as: Subash Saajan. GitHub: Subash-Saajan.
 
 ## Credentials
 
-- B.Tech, Computer Engineering (AI and Robotics), Vellore Institute of Technology, Chennai, 2021 to 2025
+- B.Tech, Computer Science and Engineering (AI and Robotics), Vellore Institute of Technology, Chennai, 2021 to 2025
 - AWS Certified Solutions Architect, Associate (2024); AWS Certified Cloud Practitioner (2024)
 - Best Paper, ASCIS 2024 (Springer CCIS): VANET security through blockchain-based location verification. [DOI](https://doi.org/10.1007/978-3-031-86302-8_25)
 
